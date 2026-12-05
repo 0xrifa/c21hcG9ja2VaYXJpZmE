@@ -12,49 +12,51 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Zarifa =====
-[1]Zarifa      |05:41:37 | 04-12-2026| login OK @myrifaa | score=4000 rank=1592
-[1]Zarifa      |05:41:37 | 04-12-2026| serverTime=2026-12-04T05:41:37.000Z local=2026-12-04T05:41:37.991Z
+[1]Zarifa      |13:58:25 | 05-12-2026| login OK @myrifaa | score=4090 rank=1521
+[1]Zarifa      |13:58:25 | 05-12-2026| serverTime=2026-12-05T13:58:25.000Z local=2026-12-05T13:58:25.347Z
 --> [1]Zarifa menjalankan: Claim Daily
-[1]Zarifa      |05:41:39 | 04-12-2026| daily: OK +10 poin score=4010
---> [1]Zarifa menjalankan: Auto All Tasks (8 pending)
-[1]Zarifa      |05:41:40 | 04-12-2026| [1/8] b78611b4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/myrifaa/status/2128725939335353991
-[1]Zarifa      |05:41:40 | 04-12-2026| delay 10s...
-[1]Zarifa      |05:41:52 | 04-12-2026| [2/8] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/myrifaa/status/2128725982239848559
-[1]Zarifa      |05:41:52 | 04-12-2026| delay 10s...
-[1]Zarifa      |05:42:03 | 04-12-2026| [3/8] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/myrifaa/status/2128726231295405601
-[1]Zarifa      |05:42:03 | 04-12-2026| delay 10s...
-[1]Zarifa      |05:42:14 | 04-12-2026| [4/8] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/myrifaa/status/2128726274856992727
-[1]Zarifa      |05:42:14 | 04-12-2026| delay 10s...
-[1]Zarifa      |05:42:26 | 04-12-2026| [5/8] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/myrifaa/status/2128726003238471462
-[1]Zarifa      |05:42:26 | 04-12-2026| delay 10s...
-[1]Zarifa      |05:42:37 | 04-12-2026| [6/8] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/myrifaa/status/2128726139102757350
-[1]Zarifa      |05:42:37 | 04-12-2026| delay 10s...
-[1]Zarifa      |05:42:48 | 04-12-2026| [7/8] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/myrifaa/status/2128726253396186172
-[1]Zarifa      |05:42:48 | 04-12-2026| delay 10s...
-[1]Zarifa      |05:43:00 | 04-12-2026| [8/8] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/myrifaa/status/2128726477913614091
-[1]Zarifa      |05:43:00 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Zarifa      |05:43:01 | 04-12-2026| [1/1] b78611b4 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128719191016608 | proof=https://x.com/myrifaa/status/2128726374489208072
+[1]Zarifa      |13:58:26 | 05-12-2026| daily: OK +10 poin score=4100
+--> [1]Zarifa menjalankan: Auto All Tasks (9 pending)
+[1]Zarifa      |13:58:28 | 05-12-2026| [1/9] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/myrifaa/status/2129213305440733460
+[1]Zarifa      |13:58:28 | 05-12-2026| delay 10s...
+[1]Zarifa      |13:58:39 | 05-12-2026| [2/9] 3f921100 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/myrifaa/status/2129213294545714489
+[1]Zarifa      |13:58:39 | 05-12-2026| delay 10s...
+[1]Zarifa      |13:58:51 | 05-12-2026| [3/9] b806019c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/myrifaa/status/2129213443047134272
+[1]Zarifa      |13:58:51 | 05-12-2026| delay 10s...
+[1]Zarifa      |13:59:03 | 05-12-2026| [4/9] 6336439d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/myrifaa/status/2129213409248995962
+[1]Zarifa      |13:59:03 | 05-12-2026| delay 10s...
+[1]Zarifa      |13:59:15 | 05-12-2026| [5/9] fbed8b9e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/myrifaa/status/2129213648320651299
+[1]Zarifa      |13:59:15 | 05-12-2026| delay 10s...
+[1]Zarifa      |13:59:26 | 05-12-2026| [6/9] bd9297c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/myrifaa/status/2129213450147144953
+[1]Zarifa      |13:59:26 | 05-12-2026| delay 10s...
+[1]Zarifa      |13:59:38 | 05-12-2026| [7/9] 46c286f4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/myrifaa/status/2129213783449368765
+[1]Zarifa      |13:59:38 | 05-12-2026| delay 10s...
+[1]Zarifa      |13:59:50 | 05-12-2026| [8/9] 6f902677 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/myrifaa/status/2129213623186551750
+[1]Zarifa      |13:59:50 | 05-12-2026| delay 10s...
+[1]Zarifa      |14:00:02 | 05-12-2026| [9/9] 8d90e373 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/myrifaa/status/2129213857447184712
+[1]Zarifa      |14:00:02 | 05-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Zarifa      |14:00:03 | 05-12-2026| [1/1] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129157354012979 | proof=https://x.com/myrifaa/status/2129213897466789929
 --> [1]Zarifa menjalankan: Watch Anime
-[1]Zarifa      |05:43:01 | 04-12-2026| watch: semua video sudah completed
+[1]Zarifa      |14:00:03 | 05-12-2026| watch: semua video sudah completed
 --> [1]Zarifa menjalankan: Read Article
-[1]Zarifa      |05:43:01 | 04-12-2026| news: 37/38 artikel selesai dibaca
-[1]Zarifa      |05:43:02 | 04-12-2026| mint eligibility: {"userId":"1748181729108750336","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zarifalavani","status":"submitted","revision":"49fcc19a-5f75-49c0-8afa-0d6948e60
-[1]Zarifa      |05:43:08 | 04-12-2026| news [1/1] oshi-claim-how-to-2026-12: OK completed=38
+[1]Zarifa      |14:00:04 | 05-12-2026| news: 38/38 artikel selesai dibaca
+[1]Zarifa      |14:00:04 | 05-12-2026| mint eligibility: {"userId":"1748181729108750336","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zarifalavani","status":"submitted","revision":"49fcc19a-5f75-49c0-8afa-0d6948e60
+[1]Zarifa      |14:00:04 | 05-12-2026| news: semua artikel sudah dibaca
 --> [1]Zarifa menjalankan: Quiz Anime
 --> [1]Zarifa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Zarifa      |05:43:11 | 04-12-2026| music: kedua misi sudah tercapai, stop
-[1]Zarifa      |05:43:12 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Zarifa      |05:43:12 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Zarifa      |05:43:12 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Zarifa      |14:00:07 | 05-12-2026| music: kedua misi sudah tercapai, stop
+[1]Zarifa      |14:00:07 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Zarifa      |14:00:07 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Zarifa      |14:00:07 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Zarifa menjalankan: Claim Missions
-[1]Zarifa      |05:43:12 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Zarifa      |05:43:12 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Zarifa      |05:43:12 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Zarifa      |14:00:08 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Zarifa      |14:00:08 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Zarifa      |14:00:08 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Zarifa menjalankan: Check Eligibility
 
 --- eligibility [1]Zarifa ---
-  @myrifaa | score=4000 rank=1592
-  tasks    [############--------] 11/19
+  @myrifaa | score=4090 rank=1521
+  tasks    [#######-------------] 5/14
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -65,17 +67,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Zarifa menjalankan: Read Manga
-[1]Zarifa      |05:43:14 | 04-12-2026| manga: 0/13 chapter belum completed
+[1]Zarifa      |14:00:11 | 05-12-2026| manga: 0/13 chapter belum completed
 --> [1]Zarifa menjalankan: Get Gift
-[1]Zarifa      |05:43:16 | 04-12-2026| gift: 3/12 belum diterima
-[1]Zarifa      |05:43:17 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Zarifa      |05:43:19 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Zarifa      |05:43:21 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Zarifa      |14:00:13 | 05-12-2026| gift: 3/12 belum diterima
+[1]Zarifa      |14:00:13 | 05-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Zarifa      |14:00:16 | 05-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Zarifa      |14:00:18 | 05-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Zarifa menjalankan: Setup Profile
-[1]Zarifa      |05:43:24 | 04-12-2026| profile: bio="https://x.com/myrifaa" fav=kagura rewardAt=1791690042
-[1]Zarifa      |05:43:24 | 04-12-2026| profile: bonus sudah diklaim, skip
+[1]Zarifa      |14:00:21 | 05-12-2026| profile: bio="https://x.com/myrifaa" fav=kagura rewardAt=1791690042
+[1]Zarifa      |14:00:21 | 05-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Zarifa menjalankan: Bind Wallet
-[1]Zarifa      |05:43:24 | 04-12-2026| wallet: sudah terikat AyGpUTJf9m... (solana)
+[1]Zarifa      |14:00:21 | 05-12-2026| wallet: sudah terikat AyGpUTJf9m... (solana)
 
 == RINGKASAN ==
-- Zarifa: daily=claimed | tasks OK 9/9 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 1 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Zarifa: daily=claimed | tasks OK 10/10 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
